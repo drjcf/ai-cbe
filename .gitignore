@@ -34,3 +34,24 @@ next-env.d.ts
 
 # exports
 /public/exports/*
+
+# Auto-added by migration script
+.env
+.env.*
+*.env
+.poo
+*.poo
+serviceAccount*.json
+*credentials*.json
+firebase-adminsdk*.json
+node_modules/
+.next/
+.firebase/hosting/
+dist/
+build/
+out/
+venv/
+myenv/
+__pycache__/
+*.zip
+*.tar.gz
